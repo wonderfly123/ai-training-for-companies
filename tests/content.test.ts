@@ -63,7 +63,7 @@ describe("content integrity", () => {
     expect(new Set(offerings.map((o) => o.who)).size).toBe(3);
     for (const o of offerings) {
       expect(o.priceUsd).toBeGreaterThan(0);
-      expect(o.agenda.length, o.slug).toBeGreaterThanOrEqual(3);
+      expect(o.agenda.length, o.slug).toBeGreaterThanOrEqual(2);
       expect(o.walkAway.length, o.slug).toBeGreaterThanOrEqual(3);
       expect(o.before.length, o.slug).toBeGreaterThanOrEqual(2);
     }

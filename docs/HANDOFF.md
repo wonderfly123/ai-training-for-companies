@@ -34,8 +34,8 @@ All three are hands-on, use the client's real workflows, and end with something 
 
 | Offering | Format | Length | For | Price | Ends with |
 |---|---|---|---|---|---|
-| **One-day virtual workshop** | Remote, Zoom | 1 day, 6 hours | Any team already using ChatGPT or Copilot that wants more from it | $7,500 | Everyone set up with Claude Code or Codex, one repetitive task per person handed off, a written workflow each person keeps |
-| **One-day on-site workshop** | In person, at their office | 1 day, 8 hours | Leadership and the people who run operations, deciding what to build first | $15,000 | Operations map, a working prototype of one system, ranked list of the next three, written plan within a week |
+| **One-day virtual workshop** | Remote, Zoom | 1 day, 4 hours | Any team already using ChatGPT or Copilot that wants more from it | $7,500 | Everyone set up with Claude Code or Codex, one repetitive task per person handed off, a written workflow each person keeps |
+| **One-day on-site workshop** | In person, at their office | 1 day, 4 hours | Leadership and the people who run operations, deciding what to build first | $15,000 | Operations map, a working prototype of one system, ranked list of the next three, written plan within a week |
 | **Two-day on-site intensive** | In person, at their office | 2 days, all day | The 4 to 8 people who will build and run the first system | $25,000 | One working system against their real data, deployed, with a runbook. Each person using Claude Code or Codex on their own work. Two weeks of support |
 
 Full agendas, "what you walk away with," and "before day one" lists are on the site at `/offerings/virtual`, `/offerings/workshop`, `/offerings/intensive`, and in `src/content/offerings.ts`.

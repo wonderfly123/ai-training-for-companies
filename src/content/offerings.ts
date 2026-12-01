@@ -25,13 +25,13 @@ export const offerings: Offering[] = [
     slug: "virtual",
     name: "One-day virtual workshop",
     format: "Remote, over Zoom",
-    duration: "1 day, 6 hours",
+    duration: "1 day, 4 hours",
     who: "Any team already using ChatGPT or Copilot that wants more from it, in one office or spread out",
     outcome:
       "Everyone moves from chatting with AI to running Claude Code, Codex, and agents on their own work, and leaves with one repetitive task handed off.",
     priceUsd: 7500,
     includes: [
-      "Six hours live over Zoom",
+      "Four hours live over Zoom",
       "Claude Code or Codex set up on each person's machine",
       "Hands-on time on each person's real tasks, with us reviewing",
       "A written workflow and review checklist for each person",
@@ -42,15 +42,15 @@ export const offerings: Offering[] = [
         body: "Setup. Everyone gets Claude Code or Codex installed and connected to the files and tools they work in.",
       },
       {
-        label: "Hours 2 to 3",
+        label: "Hour 2",
         body: "How the best AI users work. The difference between asking a chatbot and handing a multi-step task to an agent, shown live, then done by each person on a task they brought.",
       },
       {
-        label: "Hours 4 to 5",
+        label: "Hour 3",
         body: "Each person picks one repetitive part of their week and scripts it or hands it to an agent. We review as they go.",
       },
       {
-        label: "Hour 6",
+        label: "Hour 4",
         body: "Checking the output. What to hand off, what to keep, how to review agent work, and a short written workflow each person keeps.",
       },
     ],
@@ -70,7 +70,7 @@ export const offerings: Offering[] = [
     slug: "workshop",
     name: "One-day on-site workshop",
     format: "In person, at your office",
-    duration: "1 day, 8 hours",
+    duration: "1 day, 4 hours",
     who: "Leadership and the people who run operations, deciding what to build first",
     outcome:
       "Map your operations, see how the best AI users actually work, and leave with a plan and a working prototype of your first system.",
@@ -84,19 +84,19 @@ export const offerings: Offering[] = [
     ],
     agenda: [
       {
-        label: "Morning",
+        label: "Hour 1",
         body: "Map how work actually moves through your company. We find the places where people retype, wait, or guess, and rank them by what they cost you.",
       },
       {
-        label: "Midday",
+        label: "Hour 2",
         body: "How the best AI users work. Your team already has ChatGPT or Copilot. We show the difference between asking a chatbot and running Claude Code, Codex, and agents on real tasks, then do it on yours.",
       },
       {
-        label: "Afternoon",
-        body: "We build a working prototype of one system from the morning's list, live, with your people at the keyboard.",
+        label: "Hour 3",
+        body: "We build a working prototype of one system from the first hour's list, live, with your people at the keyboard.",
       },
       {
-        label: "Close",
+        label: "Hour 4",
         body: "A ranked list of the next three systems, with rough scope and effort, and a decision on what to build first.",
       },
     ],
