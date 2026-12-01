@@ -12,7 +12,7 @@ import { service } from "@/lib/json-ld";
 export const metadata: Metadata = {
   title: "AI Training Offerings for Companies: Virtual Workshop, On-Site Workshop, Intensive",
   description:
-    "Three ways to train your team to work with AI and build AI systems: a one-day virtual workshop, a one-day workshop at your office, or a three-day intensive at your office that deploys a working system. Formats, outcomes, and pricing.",
+    "Three ways to train your team to work with AI and build AI systems: a one-day virtual workshop, a one-day workshop at your office, or a two-day intensive at your office that deploys a working system. Formats, outcomes, and pricing.",
   alternates: { canonical: "/offerings" },
 };
 

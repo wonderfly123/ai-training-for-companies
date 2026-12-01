@@ -11,7 +11,7 @@ export const faq: FaqItem[] = [
   {
     question: "What is AI training for companies?",
     answer:
-      "AI training for companies teaches a company's own employees to work with AI and to build and run AI systems instead of buying them from a vendor. That covers everything from AI data pipelines to workflow best practices to 10x productivity with Claude Code, Codex, and agents. We offer three formats: a one-day virtual workshop over Zoom, a one-day workshop at your office, and a three-day intensive at your office that ends with a working system deployed. Each is hands-on, uses your real workflows, and is taught by consultants who have built the same kind of systems for clients.",
+      "AI training for companies teaches a company's own employees to work with AI and to build and run AI systems instead of buying them from a vendor. Teams learn to build AI data pipelines, set up workflows that hold up, and get far more done with Claude Code, Codex, and agents. We offer three formats: a one-day virtual workshop over Zoom, a one-day workshop at your office, and a two-day intensive at your office that ends with a working system deployed. Each is hands-on, uses your real workflows, and is taught by consultants who have built the same kind of systems for clients.",
   },
   {
     question: "What is a forward deployed engineer?",
@@ -21,12 +21,12 @@ export const faq: FaqItem[] = [
   {
     question: "How much does AI training for a company cost?",
     answer:
-      "Three fixed fees, listed on the offerings page: $7,500 for a one-day virtual workshop, $15,000 for a one-day workshop at your office, and $25,000 for a three-day intensive at your office for a team of four to eight. No per-seat charges and no software to license. Follow-on advisory is quoted per engagement.",
+      "Three fixed fees, listed on the offerings page: $7,500 for a one-day virtual workshop, $15,000 for a one-day workshop at your office, and $25,000 for a two-day intensive at your office for a team of four to eight. No per-seat charges and no software to license. Follow-on advisory is quoted per engagement.",
   },
   {
     question: "How long does it take to train an AI engineer?",
     answer:
-      "A three-day intensive is enough for a team to build and deploy a working system against real data with guidance. Becoming fully independent takes a second and third project, which is why every format ends with a ranked list of what to build next.",
+      "A two-day intensive is enough for a team to build and deploy a working system against real data with guidance. Becoming fully independent takes a second and third project, which is why every format ends with a ranked list of what to build next.",
   },
   {
     question: "Do you teach how to use AI tools, or only how to build systems?",
@@ -41,7 +41,7 @@ export const faq: FaqItem[] = [
   {
     question: "What does the company have at the end?",
     answer:
-      "It depends on the format. After the virtual workshop, everyone is set up with Claude Code or Codex and has handed one repetitive task to an agent or a script. After the on-site workshop, you have a map of your operations, a working prototype, and a ranked list of what to build. After the three-day intensive, you have a working AI system deployed against your real data, a runbook, and a team that understands how it works.",
+      "It depends on the format. After the virtual workshop, everyone is set up with Claude Code or Codex and has handed one repetitive task to an agent or a script. After the on-site workshop, you have a map of your operations, a working prototype, and a ranked list of what to build. After the two-day intensive, you have a working AI system deployed against your real data, a runbook, and a team that understands how it works.",
   },
   {
     question: "Why train an internal team instead of hiring an AI consultant?",
@@ -51,6 +51,6 @@ export const faq: FaqItem[] = [
   {
     question: "Who teaches the program?",
     answer:
-      "Consultants who have built and deployed AI systems for clients. The program is led by founder Jordan Millhausen, who has shipped a GTM sales agent for SnapLogic, a customer success platform that surfaces churn risk, a customer service text agent, a daily document-writing pipeline, and a CRM lead pipeline that replaced Zapier for clients in events, experiential marketing, real estate, and digital native companies. He is a Solutions Engineer at Snowflake, where he works with big data at Snowflake, helping some of the world's most advanced companies understand and implement AI and leads hands-on labs, and previously led the AgentCreator bootcamps at SnapLogic.",
+      "Consultants who have built and deployed AI systems for clients. The program is led by founder Jordan Millhausen, who has shipped a GTM sales agent for SnapLogic, a customer success platform that surfaces churn risk, a customer service text agent, a daily document-writing pipeline, and a CRM lead pipeline that replaced Zapier for clients in events, experiential marketing, real estate, and digital native companies. He is a Solutions Engineer at Snowflake, where he works with big data, helping some of the world's most advanced companies understand and implement AI and leads hands-on labs, and previously led the AgentCreator bootcamps at SnapLogic.",
   },
 ];

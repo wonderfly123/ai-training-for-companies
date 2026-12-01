@@ -36,7 +36,7 @@ All three are hands-on, use the client's real workflows, and end with something 
 |---|---|---|---|---|---|
 | **One-day virtual workshop** | Remote, Zoom | 1 day, 6 hours | Any team already using ChatGPT or Copilot that wants more from it | $7,500 | Everyone set up with Claude Code or Codex, one repetitive task per person handed off, a written workflow each person keeps |
 | **One-day on-site workshop** | In person, at their office | 1 day, 8 hours | Leadership and the people who run operations, deciding what to build first | $15,000 | Operations map, a working prototype of one system, ranked list of the next three, written plan within a week |
-| **Three-day on-site intensive** | In person, at their office | 3 days, all day | The 4 to 8 people who will build and run the first system | $25,000 | One working system against their real data, deployed, with a runbook. Each person using Claude Code or Codex on their own work. Two weeks of support |
+| **Two-day on-site intensive** | In person, at their office | 2 days, all day | The 4 to 8 people who will build and run the first system | $25,000 | One working system against their real data, deployed, with a runbook. Each person using Claude Code or Codex on their own work. Two weeks of support |
 
 Full agendas, "what you walk away with," and "before day one" lists are on the site at `/offerings/virtual`, `/offerings/workshop`, `/offerings/intensive`, and in `src/content/offerings.ts`.
 
@@ -70,7 +70,7 @@ Homepage metric strip (`src/content/metrics.ts`): **$6M+** client revenue suppor
 
 ## 4. The team page
 
-`/people` lists Jordan Millhausen (Founder and lead instructor) and Anthony Huni (Enterprise sales). Anthony's bio, prior career row, LinkedIn, and headshot are still marked PLACEHOLDER in `src/content/about.ts`. Jordan's headshot is in; a larger original (the current one is 300 px) would help.
+`/people` lists Jordan Millhausen (Founder and lead instructor). Jordan's headshot is in; a larger original (the current one is 300 px) would help.
 
 ---
 
@@ -123,7 +123,6 @@ npm run deck:pptx              # regenerate the PowerPoint from content
 
 ### Still placeholder
 - `src/content/site.ts`: phone and calendar link. Contact email is Jordan's Gmail.
-- Anthony's entry in `src/content/about.ts`.
 - Screenshots: every gray box on a case study page names the exact screen to drop in. Add the image to `public/images/` and set `screenshot.src` on that case study. Jordan has a Windansea Banquet Event Order screenshot that needs customer details covered first; `scripts/redact-beo.py` does that once the file is at `assets/beo.png`.
 - SMTP credentials for the contact form (`.env.example` lists them). Until set, the form returns a "not configured" error.
 - Domain: `aitrainingforcompanies.com` was available by whois on 2026-10-09. Not purchased yet.
@@ -183,7 +182,6 @@ Set these together, then track them in a shared sheet: conversations started, ca
 
 - Confirm or replace the two unverified homepage metrics (10K+ conversations, 200+ hours).
 - Confirm the SnapLogic case study details.
-- Fill in Anthony's bio, LinkedIn, and headshot.
 - Buy the domain, set up the contact email on it, replace the Gmail address.
 - Collect screenshots for the case study pages (Wonderfly dashboard, Windansea intake and Run of Show, Applegate webhook dashboard, SnapLogic agent).
 - Set SMTP so the contact form delivers.

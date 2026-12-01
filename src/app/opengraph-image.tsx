@@ -30,7 +30,7 @@ export default function OpenGraphImage() {
             {site.tagline}
           </div>
           <div style={{ marginTop: 28, fontSize: 30, color: "#595959", maxWidth: 900, lineHeight: 1.3 }}>
-            A virtual workshop, an on-site workshop, or a three-day on-site intensive.
+            A virtual workshop, an on-site workshop, or a two-day on-site intensive.
           </div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 22, color: "#595959" }}>

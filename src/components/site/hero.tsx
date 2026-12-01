@@ -13,8 +13,9 @@ export function Hero() {
           {site.tagline}
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">
-          Everything from AI data pipelines to workflow best practices to 10x productivity with
-          Claude Code, Codex, and agents. Hands-on, on your team&apos;s real work.
+          We teach your team to build AI data pipelines, set up workflows that hold up, and get
+          far more done with Claude Code, Codex, and agents. Every session is hands-on and uses
+          your own work.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href="/offerings">See the offerings</Button>

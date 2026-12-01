@@ -10,7 +10,7 @@ export function OfferingsSummary() {
         <SectionHeading
           eyebrow="Offerings"
           title="Three ways to train your team"
-          lede="Six hours over Zoom, a full day at your office, or three days at your office building a working system. Hands-on, on your real work."
+          lede="Six hours over Zoom, a full day at your office, or two days at your office building a working system. Hands-on, on your real work."
         />
         <div className="mt-12">
           <OfferingsGrid compact />

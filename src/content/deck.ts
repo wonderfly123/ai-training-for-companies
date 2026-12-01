@@ -65,7 +65,7 @@ export const deck: Slide[] = [
   {
     kind: "teacher",
     heading: "Taught by consultants who have shipped this for clients",
-    body: "Every system in this deck was built by our team for a client and is in production today. We have also trained enterprise engineering teams at SnapLogic and Snowflake.",
+    body: "Every system in this deck was built by our team for a client and is in production today. Our founder has also trained enterprise engineering teams at SnapLogic and Snowflake.",
     roles: [
       {
         org: "Snowflake",

@@ -114,15 +114,15 @@ export const offerings: Offering[] = [
   },
   {
     slug: "intensive",
-    name: "Three-day on-site intensive",
+    name: "Two-day on-site intensive",
     format: "In person, at your office",
-    duration: "3 days, all day",
+    duration: "2 days, all day",
     who: "The 4 to 8 people who will build and run your first system, at least one comfortable with code or data",
     outcome:
-      "Your team builds and deploys a working AI system against your real data in three days, and each person leaves working with AI differently.",
+      "Your team builds and deploys a working AI system against your real data in two days, and each person leaves working with AI differently.",
     priceUsd: 25000,
     includes: [
-      "Three full days at your office, building with your team",
+      "Two full days at your office, building with your team",
       "One working system connected to your real data",
       "Each person working with Claude Code or Codex on their own tasks",
       "Deployment and runbook",
@@ -131,15 +131,11 @@ export const offerings: Offering[] = [
     agenda: [
       {
         label: "Day 1",
-        body: "Foundations and the pick. How LLM APIs actually work, structured outputs, tool use. Then the shift from chatbots to Claude Code, Codex, and agents, applied to each person's own work. Map the workflow and pick the system to build.",
+        body: "Foundations, the pick, and the pipeline. How LLM APIs actually work, structured outputs, tool use. Then the shift from chatbots to Claude Code, Codex, and agents, applied to each person's own work. Pick the system to build and set up the AI data pipeline that feeds it from your real data.",
       },
       {
         label: "Day 2",
-        body: "Build. Set up the AI data pipeline that feeds the system from your real data, and connect it to the tools you already run on. Design the human handoff: what it does alone, what it asks about.",
-      },
-      {
-        label: "Day 3",
-        body: "Harden and deploy. Tests, failure modes, monitoring, cost. Ship it, write the runbook, show leadership what was built, and rank what to build next.",
+        body: "Build and deploy. Connect the system to the tools you already run on and design the human handoff: what it does alone, what it asks about. Then tests, failure modes, monitoring, and cost. Ship it, write the runbook, show leadership what was built, and rank what to build next.",
       },
     ],
     walkAway: [
@@ -150,10 +146,10 @@ export const offerings: Offering[] = [
       "Two weeks of questions answered after the session",
     ],
     before: [
-      "Four to eight people out of their regular work for three full days",
+      "Four to eight people out of their regular work for two full days",
       "At least one person comfortable with code or data",
       "Access to the data and systems the project touches",
-      "A room at your office for the three days",
+      "A room at your office for the two days",
     ],
   },
 ];
