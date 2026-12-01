@@ -79,7 +79,7 @@ export const deck: Slide[] = [
       },
       {
         org: "Client work",
-        role: "Ten systems in production",
+        role: "Twenty systems in production",
         note: "SnapLogic, Nekter, Wonderfly, Windansea Coconuts, Applegate Ventures",
       },
     ],

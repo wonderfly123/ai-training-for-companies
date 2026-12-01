@@ -36,7 +36,7 @@ export const about: About = {
   ],
   careerShort: [
     { label: "Founder", value: "Jordan Millhausen" },
-    { label: "Client systems", value: "10 in production across 4 industries" },
+    { label: "Client systems", value: "20 in production across 4 industries" },
     { label: "Enterprise", value: "Big data and AI at Snowflake, AgentCreator bootcamps at SnapLogic" },
   ],
 };
