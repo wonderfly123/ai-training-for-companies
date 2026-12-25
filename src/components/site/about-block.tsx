@@ -10,9 +10,9 @@ export function AboutBlock() {
     <section className="border-b border-rule">
       <Container className="grid gap-12 py-20 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
         <Figure
-          label="Nekter dashboard for Wonderfly Arena: start a reel or story, review queue, and the week's schedule"
+          label="Content engine dashboard for Wonderfly Arena: start a reel or story, the review queue, and the week's schedule"
           src="/images/nekter-dashboard.png"
-          caption="Client work, in production"
+          caption="Wonderfly content engine, in production"
           aspect="aspect-[3/2]"
           className="self-start"
         />

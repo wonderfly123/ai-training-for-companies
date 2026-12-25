@@ -27,7 +27,7 @@ export const site: SiteConfig = {
   tagline: "We train your team to work with AI and build AI systems you own.",
   description:
     "Hands-on AI training for companies. Your team learns to build AI data pipelines, set up workflows that hold up, and get far more done with Claude Code, Codex, and agents, using its own work. A one-day virtual workshop, a one-day on-site workshop, or a two-day on-site intensive.",
-  url: "https://aitrainingforcompanies.com",
+  url: "https://ai-training-for-companies.vercel.app",
   founder: {
     name: "Jordan Millhausen",
     title: "Founder",
