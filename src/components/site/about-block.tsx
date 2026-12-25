@@ -10,9 +10,11 @@ export function AboutBlock() {
     <section className="border-b border-rule">
       <Container className="grid gap-12 py-20 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
         <Figure
-          label="Team photo or a screenshot of a client system"
+          label="Nekter dashboard for Windansea: posts waiting on review and today's publishing queue"
+          src="/images/nekter-dashboard.png"
           caption="Client work, in production"
-          aspect="aspect-[4/5]"
+          aspect="aspect-[5/4]"
+          className="self-start"
         />
         <div>
           <SectionHeading
