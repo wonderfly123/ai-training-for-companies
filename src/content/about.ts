@@ -31,7 +31,7 @@ export const about: About = {
   intro:
     "AI Training For Companies is run by consultants who build AI systems for clients and then teach client teams to build the next ones. Every instructor has shipped production systems. None of them teach from slides alone.",
   shortBio: [
-    "AI Training For Companies is a consultancy. Founder Jordan Millhausen is a Solutions Engineer at Snowflake, where he works with big data and helps some of the world's most advanced companies understand and implement AI. He has trained enterprise engineering teams through hands-on labs at Snowflake and the AgentCreator bootcamps at SnapLogic. Our team has designed, built, and deployed AI and automation systems for clients in events, experiential marketing, real estate, and digital native companies.",
+    "AI Training For Companies is a consultancy. Founder Jordan Millhausen is a Solutions Engineer at Snowflake, where he works with big data and helps some of the world's most advanced companies understand and implement AI. He has trained enterprise engineering teams through hands-on labs at Snowflake and the AgentCreator bootcamps at SnapLogic. He has designed, built, and deployed AI and automation systems for clients in events, experiential marketing, real estate, and digital native companies.",
     "The program exists because the same lesson came up at every client: systems built by outsiders stop improving the day the outsiders leave. The durable fix is a team inside the company that can build and maintain them.",
   ],
   careerShort: [
