@@ -24,7 +24,7 @@ export interface SiteConfig {
  */
 export const site: SiteConfig = {
   name: "AI Training For Companies",
-  tagline: "We train your team to work with AI and build AI systems you own.",
+  tagline: "I train your team to work with AI and build AI systems you own.",
   description:
     "Hands-on AI training for companies. Your team learns to build AI data pipelines, set up workflows that hold up, and get far more done with Claude Code, Codex, and agents, using its own work. A one-day virtual workshop, a one-day on-site workshop, or a two-day on-site intensive.",
   url: "https://ai-training-for-companies.vercel.app",

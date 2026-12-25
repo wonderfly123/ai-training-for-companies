@@ -52,7 +52,7 @@ export const caseStudies: CaseStudy[] = [
     role: "Internal build",
     title: "GTM sales assistant",
     summary:
-      "SnapLogic sells an integration and agent platform to enterprises. We built an AI assistant on that platform for SnapLogic's own go-to-market team, so reps walk into every call prepared.",
+      "SnapLogic sells an integration and agent platform to enterprises. I built an AI assistant on that platform for SnapLogic's own go-to-market team, so reps walk into every call prepared.",
     problem:
       "Before every call, reps and sales engineers gathered account history, open tickets, and product context from several systems. AgentCreator was a natural fit to bring all of it into one place, on the same platform the team sells.",
     built: [

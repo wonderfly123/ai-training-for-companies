@@ -11,7 +11,7 @@ export const faq: FaqItem[] = [
   {
     question: "What is AI training for companies?",
     answer:
-      "AI training for companies teaches a company's own employees to work with AI and to build and run AI systems instead of buying them from a vendor. Teams learn to build AI data pipelines, set up workflows that hold up, and get far more done with Claude Code, Codex, and agents. We offer three formats: a one-day virtual workshop over Zoom, a one-day workshop at your office, and a two-day intensive at your office that ends with a working system deployed. Each is hands-on, uses your real workflows, and is taught by consultants who have built the same kind of systems for clients.",
+      "AI training for companies teaches a company's own employees to work with AI and to build and run AI systems instead of buying them from a vendor. Teams learn to build AI data pipelines, set up workflows that hold up, and get far more done with Claude Code, Codex, and agents. There are three formats: a one-day virtual workshop over Zoom, a one-day workshop at your office, and a two-day intensive at your office that ends with a working system deployed. Each is hands-on, uses your real workflows, and is taught by a consultant who has built the same kind of systems for clients.",
   },
   {
     question: "What is a forward deployed engineer?",
@@ -51,6 +51,6 @@ export const faq: FaqItem[] = [
   {
     question: "Who teaches the program?",
     answer:
-      "Consultants who have built and deployed AI systems for clients. The program is led by founder Jordan Millhausen, who has shipped a GTM sales agent for SnapLogic, a customer success platform that surfaces churn risk, a customer service text agent, a daily document-writing pipeline, and a CRM lead pipeline that replaced Zapier for clients in events, experiential marketing, real estate, and digital native companies. He is a Solutions Engineer at Snowflake, where he works with big data, helping some of the world's most advanced companies understand and implement AI and leads hands-on labs, and previously led the AgentCreator bootcamps at SnapLogic.",
+      "Founder Jordan Millhausen teaches every session. He has shipped a GTM sales agent for SnapLogic, a customer success platform that surfaces churn risk, a customer service text agent, a daily document-writing pipeline, and a CRM lead pipeline that replaced Zapier for clients in events, experiential marketing, real estate, and digital native companies. He is a Solutions Engineer at Snowflake, where he works with big data, helping some of the world's most advanced companies understand and implement AI and leads hands-on labs, and previously led the AgentCreator bootcamps at SnapLogic.",
   },
 ];

@@ -5,7 +5,7 @@ import { ContactCta } from "@/components/site/contact-cta";
 export const metadata: Metadata = {
   title: "AI Systems Built In-House, Case Studies",
   description:
-    "AI and automation systems we built for clients: a GTM sales agent, a customer success platform that surfaces churn risk, a customer service text agent, an operations app, and a CRM lead pipeline with a public lead-routing site.",
+    "AI and automation systems I built for clients: a GTM sales agent, a customer success platform that surfaces churn risk, a customer service text agent, an operations app, and a CRM lead pipeline with a public lead-routing site.",
   alternates: { canonical: "/work" },
 };
 

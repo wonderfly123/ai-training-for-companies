@@ -54,7 +54,7 @@ export const deck: Slide[] = [
     kind: "fde",
     heading: "The fix is a small team inside your company that builds and owns the systems",
     definition:
-      "A forward deployed engineer works inside the business, understands the actual workflow, and ships software that fixes it. Enterprise software companies place them at customer sites. We train your own people to do the job.",
+      "A forward deployed engineer works inside the business, understands the actual workflow, and ships software that fixes it. Enterprise software companies place them at customer sites. I train your own people to do the job.",
     points: [
       "They know your business, so they build the right thing the first time.",
       "They stay, so the systems get maintained and the next one gets built.",
@@ -64,8 +64,8 @@ export const deck: Slide[] = [
   },
   {
     kind: "teacher",
-    heading: "Taught by consultants who have shipped this for clients",
-    body: "Every system in this deck was built by our team for a client and is in production today. Our founder has also trained enterprise engineering teams at SnapLogic and Snowflake.",
+    heading: "Taught by a consultant who has shipped this for clients",
+    body: "Every system in this deck was built by Jordan Millhausen for a client and is in production today. He has also trained enterprise engineering teams at SnapLogic and Snowflake.",
     roles: [
       {
         org: "Snowflake",
@@ -133,7 +133,7 @@ export const deck: Slide[] = [
   {
     kind: "next",
     heading: "Next step",
-    body: "Reply to the email this came with, or write to the address below. Tell us the one workflow in your company that wastes the most human time.",
+    body: "Reply to the email this came with, or write to the address below. Tell me the one workflow in your company that wastes the most human time.",
     steps: [
       "A 30-minute call about that workflow",
       "A one-page proposal naming the system and the cohort",

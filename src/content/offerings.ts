@@ -33,7 +33,7 @@ export const offerings: Offering[] = [
     includes: [
       "Four hours live over Zoom",
       "Claude Code or Codex set up on each person's machine",
-      "Hands-on time on each person's real tasks, with us reviewing",
+      "Hands-on time on each person's real tasks, with me reviewing",
       "A written workflow and review checklist for each person",
     ],
     agenda: [
@@ -47,7 +47,7 @@ export const offerings: Offering[] = [
       },
       {
         label: "Hour 3",
-        body: "Each person picks one repetitive part of their week and scripts it or hands it to an agent. We review as they go.",
+        body: "Each person picks one repetitive part of their week and scripts it or hands it to an agent. I review as they go.",
       },
       {
         label: "Hour 4",
@@ -85,15 +85,15 @@ export const offerings: Offering[] = [
     agenda: [
       {
         label: "Hour 1",
-        body: "Map how work actually moves through your company. We find the places where people retype, wait, or guess, and rank them by what they cost you.",
+        body: "Map how work actually moves through your company. I find the places where people retype, wait, or guess, and rank them by what they cost you.",
       },
       {
         label: "Hour 2",
-        body: "How the best AI users work. Your team already has ChatGPT or Copilot. We show the difference between asking a chatbot and running Claude Code, Codex, and agents on real tasks, then do it on yours.",
+        body: "How the best AI users work. Your team already has ChatGPT or Copilot. I show the difference between asking a chatbot and running Claude Code, Codex, and agents on real tasks, then do it on yours.",
       },
       {
         label: "Hour 3",
-        body: "We build a working prototype of one system from the first hour's list, live, with your people at the keyboard.",
+        body: "I build a working prototype of one system from the first hour's list, live, with your people at the keyboard.",
       },
       {
         label: "Hour 4",
@@ -109,7 +109,7 @@ export const offerings: Offering[] = [
     before: [
       "The people who run operations in the room, plus whoever decides what gets built",
       "Access to one real workflow: the spreadsheet, inbox, or system it lives in",
-      "A conference room and a projector. We bring the rest",
+      "A conference room and a projector. I bring the rest",
     ],
   },
   {

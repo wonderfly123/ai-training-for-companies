@@ -27,11 +27,11 @@ export interface About {
 }
 
 export const about: About = {
-  lede: "The team",
+  lede: "Who you work with",
   intro:
-    "AI Training For Companies is run by consultants who build AI systems for clients and then teach client teams to build the next ones. Every instructor has shipped production systems. None of them teach from slides alone.",
+    "AI Training For Companies is run by Jordan Millhausen. He builds AI systems for clients and then teaches client teams to build the next ones. He shipped every system on this site, and every session he teaches is hands-on.",
   shortBio: [
-    "AI Training For Companies is a consultancy. Founder Jordan Millhausen is a Solutions Engineer at Snowflake, where he works with big data and helps some of the world's most advanced companies understand and implement AI. He has trained enterprise engineering teams through hands-on labs at Snowflake and the AgentCreator bootcamps at SnapLogic. He has designed, built, and deployed AI and automation systems for clients in events, experiential marketing, real estate, and digital native companies.",
+    "AI Training For Companies is run by Jordan Millhausen, a Solutions Engineer at Snowflake, where he works with big data and helps some of the world's most advanced companies understand and implement AI. He has trained enterprise engineering teams through hands-on labs at Snowflake and the AgentCreator bootcamps at SnapLogic. He has designed, built, and deployed AI and automation systems for clients in events, experiential marketing, real estate, and digital native companies.",
     "The program exists because the same lesson came up at every client: systems built by outsiders stop improving the day the outsiders leave. The durable fix is a team inside the company that can build and maintain them.",
   ],
   careerShort: [
@@ -45,7 +45,7 @@ export const people: Person[] = [
   {
     slug: "jordan-millhausen",
     name: "Jordan Millhausen",
-    title: "Founder and lead instructor",
+    title: "Founder and instructor",
     lede: "Solutions Engineer at Snowflake, helping some of the world's most advanced companies understand and implement AI. Before that, led the AgentCreator bootcamps at SnapLogic. Designed and shipped every client system on this site.",
     bio: [
       "Jordan Millhausen is a Solutions Engineer at Snowflake, where he works with big data, helping some of the world's most advanced companies understand and implement AI, and leads hands-on labs for customer teams. Before that he was an Enterprise Sales Engineer at SnapLogic, where he led the AgentCreator bootcamps that taught customer teams to build their own AI agents and built the company's first GTM sales agent.",

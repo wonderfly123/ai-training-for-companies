@@ -27,10 +27,10 @@ export const pitch = {
   fluency: [
     "Most teams use AI like a search box.",
     "The best users run Claude Code and Codex, hand work to agents, and script the rest.",
-    "We teach that way of working on your team\u2019s real tasks.",
+    "I teach that way of working on your team\u2019s real tasks.",
   ],
-  offeringsHeading: "Three ways to work with us",
-  offeringsSub: "Your team builds. We teach, review, and support it after.",
+  offeringsHeading: "Three ways to work with me",
+  offeringsSub: "Your team builds. I teach, review, and support it after.",
   outcomesHeading: "What your team can do after",
   outcomes: [
     "Build on LLM APIs with structured outputs and tool use",
@@ -79,5 +79,5 @@ export const pitch = {
   ] satisfies PitchCase[],
   priceHeading: "Fixed fees. No per-seat charges.",
   nextHeading: "Next step",
-  next: "Tell us the one workflow in your company that wastes the most human time.",
+  next: "Tell me the one workflow in your company that wastes the most human time.",
 };

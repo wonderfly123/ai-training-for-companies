@@ -13,21 +13,21 @@ export function Hero() {
           {site.tagline}
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">
-          We teach your team to build AI data pipelines, set up workflows that hold up, and get
+          I teach your team to build AI data pipelines, set up workflows that hold up, and get
           far more done with Claude Code, Codex, and agents. Every session is hands-on and uses
           your own work.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href="/offerings">See the offerings</Button>
           <Button href="/contact" variant="ghost">
-            Contact us
+            Get in touch
           </Button>
         </div>
         <div className="mt-14">
           <Figure
             label="Nekter customer success platform, account health and Barry assistant"
             video="/videos/nekter-demo.mp4"
-            caption="Nekter, a customer success platform we built: account health scores, churn and expansion signals from every interaction, and a natural-language assistant over the data."
+            caption="Nekter, a customer success platform I built: account health scores, churn and expansion signals from every interaction, and a natural-language assistant over the data."
             aspect="aspect-[2/1]"
             priority
           />

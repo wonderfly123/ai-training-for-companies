@@ -20,12 +20,12 @@ export const program: Program = {
     {
       n: "01",
       title: "Pick the system",
-      body: "We map your operations and choose one workflow where people retype, wait, or guess.",
+      body: "I map your operations and choose one workflow where people retype, wait, or guess.",
     },
     {
       n: "02",
       title: "Your team builds it",
-      body: "Your people write the code and wire the integrations. We teach, review, and keep it on the rails.",
+      body: "Your people write the code and wire the integrations. I teach, review, and keep it on the rails.",
     },
     {
       n: "03",

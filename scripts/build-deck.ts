@@ -159,7 +159,7 @@ function light(section: string, title: string) {
 pitch.cases.forEach((c, i) => {
   const s = light(`Case ${i + 1}`, c.title);
   label(s, c.company, M, 0.3, CW);
-  const rows: [string, string][] = [["Problem", c.problem], ["What we built", c.built], ["Result", c.result]];
+  const rows: [string, string][] = [["Problem", c.problem], ["What was built", c.built], ["Result", c.result]];
   rows.forEach(([k, v], j) => {
     const y = 1.75 + j * 1.0;
     rule(s, M, y, CW, j === 0);

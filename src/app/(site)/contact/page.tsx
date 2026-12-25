@@ -7,7 +7,7 @@ import { ContactForm } from "@/components/site/contact-form";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Ask about a virtual workshop, on-site workshop, or intensive for your company. Tell us the workflow that wastes the most human time and we will reply within two business days.",
+  description: "Ask about a virtual workshop, on-site workshop, or intensive for your company. Tell me the workflow that wastes the most human time and I will reply within two business days.",
   alternates: { canonical: "/contact" },
 };
 
@@ -19,8 +19,8 @@ export default function ContactPage() {
           <SectionHeading
             as="h1"
             eyebrow="Contact"
-            title="Tell us about the workflow"
-            lede="Tell us the one process in your company where people retype, wait, or guess. We will tell you which format fits, or whether none does."
+            title="Tell me about the workflow"
+            lede="Tell me the one process in your company where people retype, wait, or guess. I will tell you which format fits, or whether none does."
           />
           <dl className="mt-10 space-y-5 border-t border-ink pt-6">
             <div>

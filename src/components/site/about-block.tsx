@@ -18,8 +18,8 @@ export function AboutBlock() {
         />
         <div>
           <SectionHeading
-            eyebrow="Who we are"
-            title="Consultants who build, then teach"
+            eyebrow="Who runs it"
+            title="A consultant who builds, then teaches"
           />
           <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-muted">
             {about.shortBio.map((p) => (
@@ -29,7 +29,7 @@ export function AboutBlock() {
           <KvTable rows={about.careerShort} className="mt-8" />
           <div className="mt-8">
             <Button href="/people" variant="ghost">
-              Meet the team
+              About Jordan
             </Button>
           </div>
         </div>

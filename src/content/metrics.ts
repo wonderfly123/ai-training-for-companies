@@ -6,8 +6,8 @@ import type { Stat } from "./case-studies";
  * or replace before launch; they are not sourced from the case studies.
  */
 export const metrics: Stat[] = [
-  { value: "$6M+", label: "Client revenue supported by systems we built" },
+  { value: "$6M+", label: "Client revenue supported by systems I built" },
   { value: "20", label: "Client systems in production" },
-  { value: "10K+", label: "Customer conversations handled by AI agents we deployed" },
+  { value: "10K+", label: "Customer conversations handled by AI agents I deployed" },
   { value: "200+", label: "Hours of manual work removed per month across clients" },
 ];
